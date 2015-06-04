@@ -10,5 +10,5 @@
 ### Briefly description of Git Bash on windows platform
 
 * Clone a repository to your local machine based on master brunch, Command line as following:
-CD your local system path: CD C:\Example;
-Clone a repository to your local system path: git clone 
+1. CD your local system path: CD C:\Example;
+1. Clone a repository to your local system path: git clone 
