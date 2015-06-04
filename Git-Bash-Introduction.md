@@ -11,4 +11,4 @@
 
 * Clone a repository to your local machine based on master brunch, Command line as following:
   1. CD your local system path: `CD C:\Example`;
-  2. Clone a repository to your local system path: git clone 
+  2. Clone a repository to your local system path: `git clone https://github.com/Bing4Autodesk/jQuery.Plugins.git`
