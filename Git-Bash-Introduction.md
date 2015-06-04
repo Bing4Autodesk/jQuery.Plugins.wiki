@@ -14,4 +14,21 @@
   2. Clone a repository to your local system path: 
 `git clone https://github.com/Bing4Autodesk/jQuery.Plugins.git`.
 
-* Create your own brunch for develop, Command line as following:
+* Create your own brunch for develop and post it git server, Command line as following:
+  1. Create a local branch on your system: `git branch plugins_bing` ;
+  2. Post your local branch to the remote git server: `git push origin learning_bing` .
+
+* Check out your own branch from remote git server for your development, Command line as following:
+  1. Checkout your own branch to your local system: `git checkout plugins_bing` ;
+  2. Synchronize your own branch with remote git server: `git pull` .
+
+* Merge your local own branch with local master branch, Command line as following:
+  1. Switch to your local master branch: `git checkout master` ;
+  2. Synchronize your local master branch with remote master branch: `git pull` ;
+  3. Switch to your local own branch: `git checkout plugins_bing` ;
+  4. Merge your local own branch with your local master branch: `git merge master` .
+
+* Commit your change to remote git branch, Command line as following:
+
+
+
