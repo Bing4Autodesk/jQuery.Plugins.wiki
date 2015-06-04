@@ -14,4 +14,4 @@
   2. Clone a repository to your local system path: 
 `git clone https://github.com/Bing4Autodesk/jQuery.Plugins.git`.
 
-### Create your own brunch for develop, Command line as following:
+* Create your own brunch for develop, Command line as following:
