@@ -30,5 +30,14 @@
 
 * Commit your change to remote git branch, Command line as following:
 
+* Delete your local branch, Command line as following:
+  1. Check your local branches: `git branch` ;
+  2. Delete your useless branch: `git branch -d learning_bing` .
+
+* Delete the remote server branch, Command line as following:
+  1. Checkout your branch from remote server: `git checkout learning_bing` ;
+  2. Synchronize your branch with remote server: `git pull` ;
+  3. Delete your useless branch from remote server: `git push origin :learning_bing` .
+
 
 
