@@ -29,20 +29,20 @@
   4. Merge your local own branch with your local master branch: `git merge master` .
 
 * Commit your change to remote git branch, Command line as following:
-1. Check the your local branch's change list: `git status` ;
-2. Add your updated source file: `git add <file-name>` ;
-3. Ignore your updated source file: git checkout <file-name>;
-4. Ignore all of your updated source files: `git checkout __.` ;
-5. Check untracked files' information: `git clean -nf` ;
-6. Clean untracked files: `git clean -f` ;
-7. Check untracked folders' information: `git clean -nfd` ;
-8. Clean untracked folders: `git clean -fd` ;
-9. Check your local branch status again;
-10. Commit your local branch's change list: `git commit -m"Chang list's commend"` ;
-11. Merge your local branch's change list into master branch: `git merge master` ;
-12. Post your local change list to remote server branch: `git push` ;
-13. Input your username and password;
-14. Synchronize your local branch with the remote server branch again: `git pull` .
+  1. Check the your local branch's change list: `git status` ;
+  2. Add your updated source file: `git add <file-name>` ;
+  3. Ignore your updated source file: git checkout <file-name>;
+  4. Ignore all of your updated source files: `git checkout __.` ;
+  5. Check untracked files' information: `git clean -nf` ;
+  6. Clean untracked files: `git clean -f` ;
+  7. Check untracked folders' information: `git clean -nfd` ;
+  8. Clean untracked folders: `git clean -fd` ;
+  9. Check your local branch status again;
+  10. Commit your local branch's change list: `git commit -m"Chang list's commend"` ;
+  11. Merge your local branch's change list into master branch: `git merge master` ;
+  12. Post your local change list to remote server branch: `git push` ;
+  13. Input your username and password;
+  14. Synchronize your local branch with the remote server branch again: `git pull` .
 
 * Delete your local branch, Command line as following:
   1. Check your local branches: `git branch` ;
