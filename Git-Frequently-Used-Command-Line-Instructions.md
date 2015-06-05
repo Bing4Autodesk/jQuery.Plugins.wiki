@@ -2,25 +2,25 @@
   The following briefly describe how to use Git to manage your project.
 
 ### Frequently Used Command Line Instructions:
-ADUC(Add|Delete|Update|Check), Revert and Reset:
+* ADUC(Add|Delete|Update|Check), Revert and Reset:
 
 
-Check project files' difference:
+* Check project files' difference:
 
 
-Check commit history:
+* Check commit history:
 
 
-Git local branch management instructions:
+* Git local branch management instructions:
 
 
-Git package management instructions:
+* Git package management instructions:
 
 
-Git cache management instructions:
+* Git cache management instructions:
 
 
-Git remote branches management instructions:
+* Git remote branches management instructions:
 
 
-Git remote repository management instructions:
+* Git remote repository management instructions:
