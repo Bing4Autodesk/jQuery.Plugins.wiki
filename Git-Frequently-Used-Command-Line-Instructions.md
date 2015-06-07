@@ -1,7 +1,7 @@
 ### Overall Introduction
 * The following briefly describe how to use Git to manage your project.
 
-### Frequently Used Command Line Instructions:
+### Frequently Used Command Line Instructions(need to update in the near future):
 * ADUC(Add|Delete|Update|Check), Revert and Reset:
 
 
